@@ -1,5 +1,3 @@
-# FigTree Framework
-
 ## Getting Started
 
 * Installation

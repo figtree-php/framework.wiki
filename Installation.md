@@ -14,3 +14,5 @@ And run the following:
 ```
 composer require figtree-php/framework
 ```
+
+After installing FigTree, you can proceed to [setting up your first application](https://github.com/figtree-php/framework/wiki/Setup).
